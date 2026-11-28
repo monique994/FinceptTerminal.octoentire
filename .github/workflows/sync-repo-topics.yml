@@ -10,7 +10,8 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write   # required to call /repos/{owner}/{repo}/topics
+  contents: write
+  administration: write   # required for PUT /repos/{owner}/{repo}/topics
 
 jobs:
   ensure-topics:
